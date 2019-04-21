@@ -90,7 +90,7 @@ This Project has been developed by the following members:
 3.Shivam Tiwari(shivam21ballia@gmail.com)
 
 Under Guidance of :
-1.Dr. Ferdous Ahmed (ferdousa@gmail.com)
+Dr. Ferdous Ahmed (ferdousa@gmail.com)
 and Tutors:
-2.NaZatul Haque Sultan(nazatulhaquesultan@gmail.com)
-3.Richa Sarma(richasarma201090@gmail.com)
+1.NaZatul Haque Sultan(nazatulhaquesultan@gmail.com)
+2.Richa Sarma(richasarma201090@gmail.com)
